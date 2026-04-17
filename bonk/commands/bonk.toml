@@ -1,0 +1,8 @@
+description = "Switch bonk tone (normal/critic/savage) or force-bonk current request"
+prompt = """
+Switch bonk tone to {{args}}. Valid: normal, critic, savage. If no arg, default normal.
+
+If {{args}} is empty or "check", run the bonk skill against the user's most recent proposal in this conversation — evaluate it against the anti-pattern heuristics in the bonk skill. If dumb, BONK. If sound, say "No bonk. Idea fine." and list 1-line reason.
+
+Persist tone for remainder of session until changed again or until user says "stop bonk".
+"""

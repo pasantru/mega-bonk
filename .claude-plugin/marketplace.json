@@ -1,0 +1,17 @@
+{
+  "name": "mega-bonk",
+  "metadata": {
+    "description": "Marketplace for the bonk plugin. Bonks dumb ideas before Claude builds them."
+  },
+  "owner": {
+    "name": "pasantru"
+  },
+  "plugins": [
+    {
+      "name": "bonk",
+      "description": "Bonk user on head when they propose a dumb idea. Pushes back on anti-patterns, overengineering, security foot-guns, scope creep. Tone: normal | critic | savage.",
+      "source": "./bonk",
+      "category": "productivity"
+    }
+  ]
+}

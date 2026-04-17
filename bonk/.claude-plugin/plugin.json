@@ -1,0 +1,11 @@
+{
+  "name": "bonk",
+  "version": "0.1.0",
+  "description": "Bonks user on head when they propose a dumb idea. Pushes back on anti-patterns, overengineering, security foot-guns, scope creep, reinventing wheels. Tone: normal | critic | savage.",
+  "author": {
+    "name": "pasantru"
+  },
+  "homepage": "https://github.com/pasantru/mega-bonk",
+  "repository": "https://github.com/pasantru/mega-bonk",
+  "license": "MIT"
+}
